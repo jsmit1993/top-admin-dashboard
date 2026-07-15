@@ -4,6 +4,48 @@
 
 }
 
+li {
+    list-style-type: none;
+    font-size: 20px;
+}
+
+.dashboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+}
+.dashtext {
+    font-size: 30px;   
+    margin: 0;
+    padding: 0; 
+    padding-left: 5px;
+}
+.svg {
+    width: 40px;
+}
+
+.svg2 {
+    width: 30px;
+}
+
+.svg3 {
+    width: 20px;
+}
+
+.svg4 {
+    width: 20px;
+}
+
+.images {
+    display: flex;
+    gap: 18px;
+    align-items: end;
+    justify-content: right;
+    padding-right: 15px;
+    padding-bottom: 10px;
+}
+
 .sidebar {
     background-color: dodgerblue;
     color: white;
@@ -16,6 +58,11 @@
     grid-template-columns: 2fr 0.75fr;
     padding: 15px;
     
+}
+
+.user {
+    display: flex;
+    gap: 10px;
 }
 .bigUserLogo{
     display: grid;
@@ -128,6 +175,8 @@ h5 {
 
 .topSearch{
     padding-top: 20px;
+    display: flex;
+    gap: 10px;
 }
 
 button {
